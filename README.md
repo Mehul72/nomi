@@ -1,5 +1,7 @@
 # Nomi
 
+[Engineering write-up by Mehul Fursule](https://www.mehulfursule.com/work/nomi)
+
 A macOS assistant that lives in the MacBook notch and runs its language model locally on Apple Silicon. No API keys, no accounts, no cloud inference.
 
 Status: Phases 1 and 2 are complete. The notch surface, global shortcut, Settings and onboarding exist; a local Qwen3 model downloads, loads and answers with streaming text; the assistant calls built-in tools (time, apps, files, clipboard, weather) with a confirmation policy. Screen understanding, knowledge, skills, MCP and voice arrive in later phases. See [PROGRESS.md](PROGRESS.md) for the current state.
